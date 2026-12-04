@@ -1,3 +1,11 @@
 *.csv
 *.xlsx
 *.parquet
+# Dados locais (removidos do historico para reduzir o repositorio)
+*.csv
+*.CSV
+*.xls
+*.XLS
+*.xlsx
+*.XLSX
+*.xlsm
